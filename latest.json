@@ -1,0 +1,11 @@
+{
+ "version": "0.3.1",
+ "notes": "Let Me Out 0.3.1",
+ "pub_date": "2026-12-27T19:11:14.573Z",
+ "platforms": {
+  "darwin-aarch64": {
+   "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTb2FYcno4K0xDVU9GN2M1WDZ0N3JqU0VORFRPNTdsTWhNN2U0anluaVN4M2hqN05QU0d1T20wYmV0cUwwTHN3YVJyWDBoekQ4b3hHZGVRakNoVGVhS3lidndqMHpiWWdNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4Mzk4Njc0CWZpbGU6TGV0TWVPdXRfMC4zLjFfYWFyY2g2NC5hcHAudGFyLmd6CnFIK3p1QlhsTjJBZTloUnI2Rm1wbnFyRERZZmdLRUQ4bXhqdWxMUy83QjNBS0RlRVNLNGlaWERFcWtocjMydEhDVHRuZnFUN2hpR1oxQWp0cGNuWEN3PT0K",
+   "url": "https://raw.githubusercontent.com/laurakulik98-cell/let-me-out-releases/main/mac/LetMeOut_0.3.1_aarch64.app.tar.gz"
+  }
+ }
+}

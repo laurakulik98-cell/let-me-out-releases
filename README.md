@@ -1,7 +1,7 @@
 # Let Me Out
 
-Telepítők és automatikus frissítések a Let Me Out játékhoz. A legújabb változat a [kiadások között](../../releases/latest) van.
+Telepítő és automatikus frissítés a Let Me Out játékhoz. A legújabb változat: [Let Me Out 0.3.1, Mac](mac/LetMeOut_0.3.1_aarch64.dmg?raw=true).
 
-Installers and automatic updates for the game Let Me Out. Get the newest version from the [releases page](../../releases/latest).
+Installer and automatic updates for the game Let Me Out. Newest version: [Let Me Out 0.3.1, Mac](mac/LetMeOut_0.3.1_aarch64.dmg?raw=true).
 
-Mac, Apple Silicon, macOS 12+.
+Apple Silicon, macOS 12+.
