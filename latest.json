@@ -1,11 +1,11 @@
 {
- "version": "0.5.0",
- "notes": "Let Me Out 0.5.0",
- "pub_date": "2026-12-28T00:05:56.429Z",
+ "version": "0.6.0",
+ "notes": "Let Me Out 0.6.0",
+ "pub_date": "2026-12-28T00:31:20.927Z",
  "platforms": {
   "darwin-aarch64": {
-   "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTb2FYcno4K0xDVUl2Mks1SkJ1Ryt4RGx5ZkJGL2toU0xvN0QyT2xCa3ZCTzNNOXpCblZOTzlSSlhkMFp3OVNTVEhQSVQ1Umpuc0MvRkVNRzR1aGlJS0l3N2lDNFdPakFRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NDE2MzIzCWZpbGU6TGV0IE1lIE91dC5hcHAudGFyLmd6CXZlcnNpb246MC41LjAKMGs0ZHM0MEhiRHc3TmI0T2hKdnpMdDRsMCtKYjRuOGtSaWtBU2FzcFpZeHFNN2lDb2V3U09kcU5FSzkyUU5YREhENjlqQzdNcVhRZjZQZkttU1pXRHc9PQo=",
-   "url": "https://raw.githubusercontent.com/laurakulik98-cell/let-me-out-releases/main/mac/LetMeOut_0.5.0_aarch64.app.tar.gz"
+   "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTb2FYcno4K0xDVU9PM00yd3VSOEZGblZaT2dFZUpDQ2FlYjZvNmprSGpGT3E1VzdEenVTU2JjOFJLV0pJb0NoNGpNMG54NVRabnYvaDBnR1VHZTh1SzZEL0NXc0JLYUFnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NDE3ODM1CWZpbGU6TGV0IE1lIE91dC5hcHAudGFyLmd6CXZlcnNpb246MC42LjAKQUhZNFNhVFRuSjJhQVVnMmwreUp6OW5oS3F2Qk5Pam9hNFBad0U2UWNCMTJLWUR4bVp6UTBWV29lRDZYaFBvWDUrc1JRbjVRQnRFZ3pCNVN4bjEzQVE9PQo=",
+   "url": "https://raw.githubusercontent.com/laurakulik98-cell/let-me-out-releases/main/mac/LetMeOut_0.6.0_aarch64.app.tar.gz"
   }
  }
 }
