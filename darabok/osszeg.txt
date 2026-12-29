@@ -1,0 +1,2 @@
+d741863a1c79ff147ca0df04e2df13ab3f4b860523cf8aa2646778133a28d89b  LetMeOut_1.0.0_aarch64.app.tar.gz
+e56303c3ae056b4e2506175b2ef7fc321a9b2f378ffeeefcfa18b6893dc839d8  LetMeOut_1.0.0_aarch64.dmg
